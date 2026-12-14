@@ -17,3 +17,26 @@ O DevGames é um projeto que consiste no desenvolvimento de uma loja virtual de 
 - JAVASCRIPT
 
 ---
+
+##   Objetivos 
+
+- Aplicar conseitos de logica de programação
+- Desenvolver interfeaces web
+- manipular elementos html com javaScript
+- Trabalhar com organização e estruturação de código
+- utilizar git e GitHub ppara versionamento
+
+  ---
+  ## funcionalidade
+
+  - Catalogo de jogos
+  - Exibição de imagens e preços
+  - Apresentação de informações dos produtos
+  - Interação com elementos da interface
+  - Simulação de compras
+  - Navegação entre os produtos
+
+    ---
+       ESTRUTURA DO PROJETO
+    <img width="127" height="145" alt="image" src="https://github.com/user-attachments/assets/49e2aa99-3560-4e1d-8ba0-4cde2432284a" />
+

@@ -38,5 +38,7 @@ O DevGames é um projeto que consiste no desenvolvimento de uma loja virtual de 
 
     ---
        ESTRUTURA DO PROJETO
+ 
+    
     <img width="127" height="145" alt="image" src="https://github.com/user-attachments/assets/49e2aa99-3560-4e1d-8ba0-4cde2432284a" />
 

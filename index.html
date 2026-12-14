@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dev Games</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <h1>🎮 DEV GAMES DA 262N</h1>
+        <p>Seu próximo nível começa aqui.</p>
+        <small>Senac São Leopoldo | Tecnologia</small>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <h2>Jogos para todos e todas 🚀</h2>
+
+        <!-- CATÁLOGO DE JOGOS -->
+        <section class="catalogo">
+
+            <!-- PRODUTO 1 -->
+            <article class="produto">
+                <img src="imagens/sonic.webp" alt="Jogo Sonic">
+                <h3>Sonic</h3>
+                <p class="preco">R$ 199,90</p>
+
+                <div class="quantidade">
+                    <button onclick="removerJogo(0)">−</button>
+                    <span id="qtd0">0</span>
+                    <button onclick="adicionarJogo(0)">+</button>
+                </div>
+            </article>
+
+            <!-- PRODUTO 2 -->
+            <article class="produto">
+                <img src="imagens/mortal komb.jpg" alt="Jogo Mortal Kombat">
+                <h3>Mortal Kombat</h3>
+                <p class="preco">R$ 249,90</p>
+
+                <div class="quantidade">
+                    <button onclick="removerJogo(1)">−</button>
+                    <span id="qtd1">0</span>
+                    <button onclick="adicionarJogo(1)">+</button>
+                </div>
+            </article>
+
+            <!-- PRODUTO 3 -->
+            <article class="produto">
+                <img src="imagens/resident.webp" alt="Jogo Resident Evil">
+                <h3>Resident Evil</h3>
+                <p class="preco">R$ 299,90</p>
+
+                <div class="quantidade">
+                    <button onclick="removerJogo(2)">−</button>
+                    <span id="qtd2">0</span>
+                    <button onclick="adicionarJogo(2)">+</button>
+                </div>
+            </article>
+
+            <!-- PRODUTO 4 -->
+            <article class="produto">
+                <img src="imagens/soper mario.webp" alt="Jogo Super Mario">
+                <h3>Super Mario</h3>
+                <p class="preco">R$ 179,90</p>
+
+                <div class="quantidade">
+                    <button onclick="removerJogo(3)">−</button>
+                    <span id="qtd3">0</span>
+                    <button onclick="adicionarJogo(3)">+</button>
+                </div>
+            </article>
+
+            <!-- PRODUTO 5 -->
+            <article class="produto">
+                <img src="imagens/wallpeper cave.webp" alt="Wallpaper Cave">
+                <h3>Wallpaper Cave</h3>
+                <p class="preco">R$ 149,90</p>
+
+                <div class="quantidade">
+                    <button onclick="removerJogo(4)">−</button>
+                    <span id="qtd4">0</span>
+                    <button onclick="adicionarJogo(4)">+</button>
+                </div>
+            </article>
+
+            <!-- PRODUTO 6 -->
+            <article class="produto">
+                <img src="imagens/last.webp" alt="The Last of Us Part I">
+                <h3>The Last of Us Part I</h3>
+                <p class="preco">R$ 199,90</p>
+
+                <div class="quantidade">
+                    <button onclick="removerJogo(5)">−</button>
+                    <span id="qtd5">0</span>
+                    <button onclick="adicionarJogo(5)">+</button>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- CARRINHO DE COMPRAS -->
+        <section class="carrinho">
+
+            <h2>🛒 Carrinho de compras</h2>
+
+            <ul id="lista"></ul>
+
+            <!-- CUPOM DE DESCONTO -->
+            <label for="cupom">Cupom promocional (DEV10)</label>
+
+            <input
+                id="cupom"
+                type="text"
+                oninput="atualizarTela()"
+                placeholder="Digite o cupom"
+            >
+
+            <p id="avisoCupom"></p>
+
+            <!-- FORMA DE PAGAMENTO -->
+            <label for="pagamento">Forma de pagamento</label>
+
+            <select id="pagamento" onchange="atualizarTela()">
+                <option value="pix">Pix (5% de desconto)</option>
+                <option value="credito">Cartão de crédito</option>
+                <option value="debito">Cartão de débito</option>
+            </select>
+
+            <!-- VALORES DA COMPRA -->
+            <p>Subtotal: <strong id="subtotal">R$ 0,00</strong></p>
+
+            <p>Desconto: <strong id="desconto">R$ 0,00</strong></p>
+
+            <p class="total">
+                Total: <strong id="total">R$ 0,00</strong>
+            </p>
+
+            <!-- BOTÕES -->
+            <button onclick="finalizarCompra()">
+                Finalizar compra
+            </button>
+
+            <button class="secundario" onclick="limparCarrinho()">
+                Limpar carrinho
+            </button>
+
+            <!-- MENSAGENS -->
+            <p id="mensagem" role="status"></p>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        Projeto educacional • Preços fictícios • Sem vendas reais
+    </footer>
+
+    <!-- ARQUIVO JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>

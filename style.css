@@ -1,0 +1,144 @@
+/* falha de Etilos*/
+/*css(cascading style Sgeets) ! falha de estilo em cascata */
+
+/* 1. CONFIGURAÇÃO GERAL */
+/*O seletor universal (*) aplica estilos a totos os elementos.*/
+
+*{  
+    /* Inclui o preenchimento e as bordas no tamanho de elementa */
+    box-sizing: border-box;
+}
+/* Define a aparencia geral da pagina*/
+body{
+    margin: 0;/* Remove a margem paredão */
+    font-family: 'Times New Roman', Times, serif;/*defina a fonte do texto*/
+    background: #1f2c65;/*cor do fundo da pagina*/
+    color: #e6d5dd;/* cor da fonte */
+}
+/*2. CABEÇALHO (HEADER) */
+header{ 
+    background: #1a8294; /*cor de fundo do cabeçalho*/ 
+    text-align: center; /*Centraliza os textos */
+    padding: 32px 16px;/* espaçamento */
+}
+/* CONTEUDO PRINCIPAL (MAIN)*/
+main{
+    max-width: 1000px; /* Define a largura máxima do conteúdo*/
+    margin: auto;/* centraliza o conteúdo horizontalmente */
+    padding: 20px;/* Adiciona o espaçamento interno*/
+}
+/* 4 . CATALAGO DE JOGO - CSS GRID*/
+/* O css GRID permite arganizar elementos em linhas e colunas. Neste projeto, os produtos serão 
+distribuídos em três colunas de tamanho iguais.*/
+.catalogo{
+
+    display: grid;/*Ativa o css grid.*/
+    grid-template-columns: repeat(3,1fr);/*cria tres colunas iguais*/
+    gap: 16px;/*espaço ente os produtos */   
+}
+/* Podemos utiliza uma vírgula para aplicar as mesmas propriedades css a deferentes seletores*/
+.produto,
+.carrinho{
+    background: #090352;/* Cor de fundo dos cards*/
+    border-radius: 12pix;/*Arredonda os cantos */
+    padding: 16px; /*Espaçamento interno*/
+}
+/*contigura~ção das imagens dos jogos */
+.produto img {
+    width: 100%;/* Ocupa toda a largura disponivel*/
+    max-height: 260px;/* Limita a altura da imagem*/
+    object-fit: contain;/* Preserva a proporção sem cortar a imagem*/ 
+}
+/* PREÇOS E VALOR TOTAL */
+.preç0,
+.total{
+    color: aqua;/*Destaque os valores em azul*/
+    font-size:1.3rem;/*Aumenta o tamanho do texto*/
+    font-weight: bold;/*Aplica negrito*/
+}
+/* 7. CONTROLE DE QUANTIDADE - FLEXBOX*/
+.quantidade{
+    display: flex;/*Ativa o flexbox-deixa flexivel*/
+    align-items: center;/*Alinhamento central*/
+    justify-content: space-between;/*Distribui os intens horizontalmente*/
+    gap: 12px; /*Define os espaços entre os elementos*/
+
+}
+/* 8. ESTILIZAÇÃO DOS BOTÕES */ 
+button{
+    background: #04021c;/*Cor de fundo de borão*/
+    columns: #bbaae6;/* cor de texto*/
+    border:0;/* Remove a borda padrão*/
+    border-radius: 6px;/*Arredonda os cantos*/
+    padding: 12,px;/*Epaçamento interno*/
+    cursor: pointer;/*Transforma cursor em mão*/
+    font-size: 1rem; /* define o tamanho do texto*/
+
+}
+/* A pseudoclasse :hover aplica um estilo quando o usuario posiciona o mouse o elemento*/
+button:hover{
+    background: lawngreen;/*quando passar o mause no botão muda a cor*/
+
+}
+/* Estilo para botão secundario*/
+.secundario{
+    background: #8191d8;
+}
+/* 9. ACESSIBILIDADE E NAVEGAÇÃO*/
+/* A pseudoclasse : focus-visible destaca os elementos que recebem foco visivel, especialmente durante
+a navegação utilizando a tecla TAB*/
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+outline: 3px solid #0f0c10;/* Adiciona um contorno amarelo*/
+
+}
+/*10.CARRINHO DE COMPRAS */
+.carrinho{
+/*Cria um espaço entre catalogo e carrinho */
+margin-top: 24 px;
+}
+/* 11. FORMULARIO */
+/* Estilização dos rótulos dos campos */
+label{
+    display: block;/* Faz o rótulo ocupar uma linha própria*/margin-top: 16px;/* espaçamentos suporior*/
+    margin-top: 16px;/* espaçamento superior */
+    margin: bottom 6px;  /*Espaçamento inferior*/
+}
+/*
+input -> campo de entrada de dadod 
+select -> campo de seleção de opçãos 
+*/
+input,
+select{
+    width: 100%; /* Ocupa toda a largura disponivel*/
+    padding: 10px;/* Espaçamento interno */
+    border-radius: 6px;/* Arredonda os cantos*/
+    border: 1px solid #211515;/* Adicione uma borda cinza*/
+    font-size: 1rem;/* Define o tamanho do texto*/
+
+}
+/* RODAPÊ*/
+footer{
+    text-align: center;/*  Centraliza o texto do rodape */
+    padding: 20px; /* a diciona espaçamento intetrno*/
+    color: #1f2c65; /* define cor do texto*/
+}
+/* 13. RESPONSIVIDADE - MEDIA QUERIES 
+ As Media queries premitem adaptar o layout de acordo com o tamanho da tela do dispositivo
+ computador:3 colunas 
+ tablets 2 colunas 
+ celulares: 1 coluna 
+ *//* Telas com larguras de ate 700 pixels*/
+ @media( max-width:700px){
+    .catalogo{
+        grid-template-columns: repeat(2,1fr);
+    }
+ } 
+
+ /* Telas com largura de até 400 pixels*/
+ @media(max-width:400px){
+    .catalogo{
+        grid-template-columns:1fr;
+    }
+ }
